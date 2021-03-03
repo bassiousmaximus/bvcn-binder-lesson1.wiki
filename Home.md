@@ -27,9 +27,12 @@ ls
 This command <strong>lists files and folders</strong> at the location where it is executed. 
 <br><br>
 
-Let's check our address on our computer using the following command: pwd
+Unix core commands can do much more.  They can be ran with "arguments" in the following way: command argument.
+
+Try this:
+
 ```{!}
-pwd
+ls -l
 ```
 
 </pre>
