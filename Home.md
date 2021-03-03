@@ -5,6 +5,7 @@
 # Binder
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/bassiousmaximus/bvcn-binder-lesson1/HEAD?urlpath=lab)
 
+<a href="https://mybinder.org/v2/gh/bassiousmaximus/bvcn-binder-lesson1/HEAD?urlpath=lab" target="_blank">binder</a>
 
 All questions regarding this work can be directed to:  
 **Gustavo A. Ramírez**  
