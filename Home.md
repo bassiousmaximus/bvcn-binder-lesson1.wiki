@@ -18,7 +18,7 @@ Here we will "demystify" the command line. Getting everyone on board with the pr
 Just click the launch/binder icon and enter a fully-functional UNIX working environment! -fyi: it may take a few mins to load... When it does, scroll to the bottom and click on the $_Terminal icon to start a terminal window. This is your work environment :)
 
 
-## Your first terminal command!
+## 1. Your first terminal command!
 copy and paste (or type) the command below into your terminal screen. press enter.
 ```{!, cache=TRUE}
 ls
@@ -79,7 +79,7 @@ Take home here: <strong>Any command in a Unix system will work like this...</str
 </details>
 
 
-## What is a path?
+## 2. What is a path?
 
 <details>
 <summary>Let's explore Unix file structure! </summary>
@@ -90,8 +90,9 @@ Note: Folders are called "directories", and each directory has its unique identi
 Not a truly new concept since the folder icons on your mac/pc GUI work the same way...<br />
 
 <br><br>
-![](https://astrobiomike.github.io/images/file_system_structure.png)
-Image from @AstrobioMike
+![](https://astrobiomike.github.io/images/file_system_structure.png =100x20)
+Image from @AstrobioMike<br />
+
 Let's check our address on our computer using the following command: pwd
 ```{!}
 pwd
