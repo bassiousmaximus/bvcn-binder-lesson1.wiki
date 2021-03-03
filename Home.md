@@ -72,10 +72,6 @@ clear
 Take home here: <strong>Any command in a Unix system will work like this...</strong>. The more familiarized that you get with the "command argument" format, the easier time you'll have navigating through directories and executing Unix programs through the shell!
 
 
-
-
-
-
 </pre>
 </details>
 
@@ -86,8 +82,11 @@ Take home here: <strong>Any command in a Unix system will work like this...</str
 <summary>Click here to check your answer </summary>
 <br>
 A directory is a literal address!
-<br><br>
 
+
+<br><br>
+![](https://astrobiomike.github.io/images/file_system_structure.png)
+Image from @AstrobioMike
 Let's check our address on our computer using the following command: pwd
 ```{!}
 pwd
