@@ -12,7 +12,7 @@ Here we will "demystify" the command line. Getting everyone on board with the pr
 # Binder
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/bassiousmaximus/bvcn-binder-lesson1/HEAD?urlpath=lab)
 
-Just click the launch/binder icon and enter a fully-functional UNIX working environment!
+Just click the launch/binder icon and enter a fully-functional UNIX working environment! -fyi: it may take a few mins to load... 
 
 
 ## What is a directory?
