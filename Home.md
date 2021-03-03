@@ -16,9 +16,14 @@ Just click the launch/binder icon and enter a fully-functional UNIX working envi
 
 
 ## Your first terminal command!: ls
-```{!}
+copy and paste (or type) the command below into your terminal screen. press enter.
+```{!, cache=TRUE}
 ls
 ```
+
+
+
+
 <details>
 <summary>Click here to check your answer </summary>
 <br>
