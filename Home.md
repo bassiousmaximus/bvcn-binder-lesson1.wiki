@@ -21,13 +21,10 @@ copy and paste (or type) the command below into your terminal screen. press ente
 ls
 ```
 
-
-
-
 <details>
-<summary>Click here to check your answer </summary>
+<summary> What does the output tell us? </summary>
 <br>
-A directory is a literal address!
+This command lists files and directories (also called folders) at the location where it is executed. 
 <br><br>
 
 Let's check our address on our computer using the following command: pwd
