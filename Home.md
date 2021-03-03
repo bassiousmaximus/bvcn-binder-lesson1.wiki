@@ -48,7 +48,8 @@ ls --help
 ```
 ... Quite an extensive list!... scroll up and down... don't shy...
 
-to clear your screen simply type: 
+
+To clear your screen simply type: 
 
 ```{!}
 clear
@@ -68,7 +69,7 @@ clear
 ```
 
 
-<strong>Take home here: Any command in a Unix system will work like this...</strong>
+Take home here: <strong>Any command in a Unix system will work like this...</strong>. The more familiarized that you get with the "command argument" format, the easier time you'll have navigating through directories and executing Unix programs through the shell!
 
 
 
