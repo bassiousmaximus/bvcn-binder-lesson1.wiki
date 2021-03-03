@@ -24,7 +24,7 @@ ls
 <details>
 <summary> What does the output tell us? </summary>
 <br>
-This command lists files and directories (also called folders) at the location where it is executed. 
+This command *lists files and directories* (also called folders) at the location where it is executed. 
 <br><br>
 
 Let's check our address on our computer using the following command: pwd
