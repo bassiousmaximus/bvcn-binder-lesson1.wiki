@@ -79,13 +79,15 @@ Take home here: <strong>Any command in a Unix system will work like this...</str
 </details>
 
 
-## What is a directory?
+## What is a path?
 
 <details>
-<summary>Click here to check your answer </summary>
+<summary>Let's explore Unix file structure! </summary>
 <br>
-A directory is a literal address!
-
+A path is a literal address!<br />
+Knowing your RELATIVE or ABSOLUTE position in your computer is very important.<br />
+Note: Folders are called "directories", and each directory has its unique identifying address.<br />
+Not a truly new concept since the folder icons on your mac/pc GUI work the same way...<br />
 
 <br><br>
 ![](https://astrobiomike.github.io/images/file_system_structure.png)
