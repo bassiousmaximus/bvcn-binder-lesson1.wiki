@@ -14,6 +14,8 @@ ramirezg@westernu.edu
 <br>
 A directory is a literal address!
 <br><br>
+</pre>
+</details>
 
 Let's check our address on our computer!
 ```{!}
