@@ -90,7 +90,7 @@ Note: Folders are called "directories", and each directory has its unique identi
 Not a truly new concept since the folder icons on your mac/pc GUI work the same way...<br />
 
 <br><br>
-![](https://astrobiomike.github.io/images/file_system_structure.png)
+![](https://astrobiomike.github.io/images/file_system_structure.png{width=40px height=400px})
 Image from @AstrobioMike<br />
 
 Let's check our address on our computer using the following command: pwd
