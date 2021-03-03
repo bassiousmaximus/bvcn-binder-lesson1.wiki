@@ -15,7 +15,7 @@ Here we will "demystify" the command line. Getting everyone on board with the pr
 Just click the launch/binder icon and enter a fully-functional UNIX working environment! -fyi: it may take a few mins to load... When it does, scroll to the bottom and click on the $_Terminal icon to start a terminal window. This is your work environment :)
 
 
-## Your first terminal command!: ls
+## Your first terminal command!
 copy and paste (or type) the command below into your terminal screen. press enter.
 ```{!, cache=TRUE}
 ls
