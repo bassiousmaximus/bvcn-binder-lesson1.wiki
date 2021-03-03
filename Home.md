@@ -6,7 +6,9 @@ All questions regarding this work can be directed to:
 **Gustavo A. Ramírez**  
 ramirezg@westernu.edu  
 zombiephylotype@gmail.com
+
 Twitter: @zombiephylotype
+
 https://orcid.org/0000-0001-8122-4898
 
 ## Using the command line
