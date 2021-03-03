@@ -7,7 +7,7 @@ All questions regarding this work can be directed to:
 **Gustavo A. Ramírez**  
 ramirezg@westernu.edu  
 
-##What is a directory?
+## What is a directory?
 
 
 ```{!}
