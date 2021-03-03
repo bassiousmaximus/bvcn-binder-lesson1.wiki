@@ -4,7 +4,7 @@
 
 All questions regarding this work can be directed to:  
 **Gustavo A. Ramírez**<br />
-ramirezg@westernu.edu<br />
+email: ramirezg@westernu.edu<br />
 Twitter: @zombiephylotype<br />
 https://orcid.org/0000-0001-8122-4898 <br />
 
