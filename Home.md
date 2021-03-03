@@ -10,9 +10,9 @@ ramirezg@westernu.edu
 ## What is a directory?
 
 <details>
-<summary>How do I dropdown?</summary>
+<summary>Click here to check your answer </summary>
 <br>
-This is how you dropdown.
+A directory is a literal address!
 <br><br>
 <pre>
 &lt;details&gt;
