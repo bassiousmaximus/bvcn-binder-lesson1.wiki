@@ -14,13 +14,11 @@ ramirezg@westernu.edu
 <br>
 A directory is a literal address!
 <br><br>
+
+Let's check our address on our computer using the following command: pwd
+```{!}
+pwd
+```
+
 </pre>
 </details>
-
-Let's check our address on our computer!
-```{!}
-count_tab_phy <- otu_table(count_tab, taxa_are_rows=T)
-tax_tab_phy <- tax_table(tax_tab)
-ASV_physeq <- phyloseq(count_tab_phy, tax_tab_phy)
-ASV_physeq
-```
