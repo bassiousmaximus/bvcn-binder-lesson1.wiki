@@ -5,6 +5,8 @@
 # Binder
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/bassiousmaximus/bvcn-binder-lesson1/HEAD?urlpath=lab)
 
+Just click the icon and enter a fully-functional UNIX working environment!
+
 All questions regarding this work can be directed to:  
 **Gustavo A. Ramírez**  
 ramirezg@westernu.edu  
