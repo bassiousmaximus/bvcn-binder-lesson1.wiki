@@ -1,6 +1,6 @@
 # Welcome to the GCBS 5084 Wikipage
 
-#This is a very brief introduction to working with Unix
+## This is a very brief introduction to working with Unix
 
 
 All questions regarding this work can be directed to:  
