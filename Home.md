@@ -46,7 +46,27 @@ for a full description of the possible arguments used with the core command "ls"
 ```{!}
 ls --help
 ```
-... Quite an extensive list!... 
+... Quite an extensive list!... scroll up and down... don't shy...
+
+to clear your screen simply type: 
+
+```{!}
+clear
+```
+
+and, of course, just out of curiosity, try: 
+
+```{!}
+clear --help
+```
+...huh...
+
+and clear again:
+
+```{!}
+clear
+```
+
 
 <strong>Take home here: Any command in a Unix system will work like this...</strong>
 
