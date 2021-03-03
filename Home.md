@@ -2,6 +2,9 @@
 
 ## A very brief introduction to working with Unix: *March 4th, 2021*
 
+# Binder
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/bassiousmaximus/bvcn-binder-lesson1/HEAD?urlpath=lab)
+
 
 All questions regarding this work can be directed to:  
 **Gustavo A. Ramírez**  
