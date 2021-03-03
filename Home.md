@@ -2,14 +2,15 @@
 
 ## A very brief introduction to working with Unix: *March 4th, 2021*
 
-# Binder
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/bassiousmaximus/bvcn-binder-lesson1/HEAD?urlpath=lab)
-
-Just click the icon and enter a fully-functional UNIX working environment!
-
 All questions regarding this work can be directed to:  
 **Gustavo A. Ramírez**  
 ramirezg@westernu.edu  
+
+# Binder
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/bassiousmaximus/bvcn-binder-lesson1/HEAD?urlpath=lab)
+
+Just click the launch/binder icon and enter a fully-functional UNIX working environment!
+
 
 ## What is a directory?
 
