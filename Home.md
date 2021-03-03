@@ -7,3 +7,9 @@ All questions regarding this work can be directed to:
 **Gustavo A. Ramírez**  
 ramirezg@westernu.edu  
 
+```{!}
+count_tab_phy <- otu_table(count_tab, taxa_are_rows=T)
+tax_tab_phy <- tax_table(tax_tab)
+ASV_physeq <- phyloseq(count_tab_phy, tax_tab_phy)
+ASV_physeq
+```
