@@ -34,6 +34,26 @@ Try this:
 ```{!}
 ls -l
 ```
+Your files are listed in alphabetical order...
+
+Here: 
+```{!}
+ls -lS
+```
+your files are sorted by size!
+
+for a full description of the possible arguments used with the core command "ls" try the following:
+```{!}
+ls --help
+```
+... Quite an extensive list!... 
+
+<strong>Take home here: Any command in a Unix system will work like this...</strong>
+
+
+
+
+
 
 </pre>
 </details>
