@@ -138,3 +138,15 @@ pwd
 ```
 </pre>
 </details>
+
+
+
+## 3. Looking at existing files and writing new ones
+copy and paste (or type) the command below into your terminal screen. press enter.
+```{!, cache=TRUE}
+ls
+```
+
+
+</pre>
+</details>
