@@ -192,5 +192,16 @@ cd genomes
 </pre>
 </details>
 
+Now, let's list (ls) the files in the genomes directory by "human-readable" size:
+```{!}
+ls -lhs
+```
+and have a look at the first 10 lines in the 3.6M file called bin20.fasta.
+```{!}
+head bin20.fasta
+```
+
+
+
 </pre>
 </details>
