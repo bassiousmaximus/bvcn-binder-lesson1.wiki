@@ -248,7 +248,7 @@ Let's move up a directory and check for it there!
 
 <details>
 <summary> Try it on your own, then drop down here </summary>
-<br>
+
 
 ```{!}
 cd ..
@@ -258,6 +258,9 @@ ls
 ```
 There it is!
 <br>
+
+</pre>
+</details>
 
 Next, we will make a new directory called "New":
 ```{!}
