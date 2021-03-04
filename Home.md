@@ -292,3 +292,5 @@ There it is!
 <br>
 Completion of the Unix crash course (~3-5h) prior to next class is highly recommended!
 https://astrobiomike.github.io/unix/
+</pre>
+</details>
