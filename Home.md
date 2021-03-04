@@ -178,5 +178,13 @@ tail ASVs1_500.fa
 Head and tail list the first and last, respectively, 10 lines of the file. 
 Our file prints more lines bc the text is "wrapped"; disregard...
 
+Next we will checkout the files in the /genomes folder:
+<details>
+<summary> Can you navigate there alone? </summary>
+<br>
+
+</pre>
+</details>
+
 </pre>
 </details>
