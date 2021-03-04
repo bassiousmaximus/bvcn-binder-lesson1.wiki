@@ -164,8 +164,16 @@ and list the file(s) again <br />
 ```{!}
 ls
 ```
+Some files can be quite large and/or not human readable. <br />
+Thus, when the content is unknown, to prevent time and computing resources from going into opening up a monster,<br />
+I have a sneak peak using the following commands: i) head, ii) tail, as follows:
 
-
+```{!}
+head ASVs1_500.fa
+```
+```{!}
+tail ASVs1_500.fa
+```
 
 </pre>
 </details>
