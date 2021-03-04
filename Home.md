@@ -257,7 +257,7 @@ cd ..
 ls
 ```
 There it is!
-<br><br>
+
 
 
 Next, we will make a new directory called "New":
