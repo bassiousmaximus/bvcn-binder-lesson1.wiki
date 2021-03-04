@@ -283,12 +283,14 @@ ls
 ```
 There it is!
 
+<br>
 
 </pre>
 </details>
 
 
-
+</pre>
+</details>
 
 
 ## 4. Additional resources and further reading/practice:
