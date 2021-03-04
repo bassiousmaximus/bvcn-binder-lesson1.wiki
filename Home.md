@@ -109,6 +109,17 @@ To list the contents of that folder use the ls command:
 ```{!}
 ls 
 ```
+to print our working directory we run: 
+```{!}
+pwd
+```
+and, indeed, confirm that we are now in the data directory (folder). <br />
+There are two additional directories here... Let's change directory (cd) into the "ASVs" directory. 
+
+```{!}
+cd ASVs
+```
+
 
 </pre>
 </details>
