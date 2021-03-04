@@ -215,9 +215,19 @@ iii) requires a "special exit" - lower case "q".
 less bin20.fasta
 ```
 to exit type "q" once.<br />
-If necessary, clear your screen.
+If necessary, clear your screen.<br />
 
+Now, to create an empty file called "Hello.txt", use the following command: 
 
+```{!}
+touch Hello.txt
+```
+you can confirm the generation of this file and its empty state using the following:
+
+```{!}
+ls
+less Hello.txt
+```
 
 </pre>
 </details>
