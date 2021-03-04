@@ -19,16 +19,18 @@ Just click the launch/binder icon and enter a fully-functional UNIX working envi
 
 
 ## 1. Your first terminal command!
-copy and paste (or type) the command below into your terminal screen. press enter.
-```{!, cache=TRUE}
-ls
-```
+
 
 <details>
 <summary> What does the output tell us? </summary>
 <br>
 This command <strong>lists files and folders</strong> at the location where it is executed. 
 <br><br>
+
+copy and paste (or type) the command below into your terminal screen. press enter.
+```{!, cache=TRUE}
+ls
+```
 
 Unix core commands can do much more.  They can be ran with "arguments" in the following way: command argument.
 
