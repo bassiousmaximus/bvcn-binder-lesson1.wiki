@@ -259,6 +259,7 @@ ls
 There it is!
 <br><br>
 
+
 Next, we will make a new directory called "New":
 ```{!}
 mkdir New
@@ -267,6 +268,7 @@ and we will use the mv command to move Hello.txt into this "New" folder:
 ```{!}
 mv Hello.txt New
 ```
+
 <details>
 <summary> Move in to the New folder and confirm that Hello.txt is there! </summary>
 <br>
