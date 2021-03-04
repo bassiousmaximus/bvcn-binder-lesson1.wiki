@@ -246,6 +246,9 @@ Hello.txt is gone... <br />
 
 Let's move up a directory and check for it there!
 
+<details>
+<summary> Try it on your own </summary>
+<br>
 ```{!}
 cd ..
 ```
@@ -254,6 +257,9 @@ ls
 ```
 
 There it is!
+<br><br>
+
+
 
 </pre>
 </details>
