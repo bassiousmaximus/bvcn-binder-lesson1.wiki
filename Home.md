@@ -226,8 +226,12 @@ you can confirm the generation of this file and its empty state using the follow
 
 ```{!}
 ls
+```
+you should see it listed along with the other files
+```{!}
 less Hello.txt
 ```
+it should be empty... Exit with "q"
 
 </pre>
 </details>
