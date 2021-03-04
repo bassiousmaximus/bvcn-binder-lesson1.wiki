@@ -22,7 +22,7 @@ Just click the launch/binder icon and enter a fully-functional UNIX working envi
 
 
 <details>
-<summary> What does the output tell us? </summary>
+<summary> "Listing" files and directories </summary>
 <br>
 This command <strong>lists files and folders</strong> at the location where it is executed. 
 <br><br>
