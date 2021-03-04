@@ -231,7 +231,9 @@ you should see it listed along with the other files
 ```{!}
 less Hello.txt
 ```
-it should be empty... Exit with "q"
+it should be empty... Exit with "q"!
+
+
 
 </pre>
 </details>
