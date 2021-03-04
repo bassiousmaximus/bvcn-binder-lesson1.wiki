@@ -143,7 +143,7 @@ pwd
 
 
 
-## 3. Reading, writing, and moving files and directories in the terminal2
+## 3. Reading, writing, and moving files and directories in the terminal
 
 <details>
 <summary>Opening existing files and writing new ones </summary>
@@ -282,6 +282,28 @@ ls
 There it is!
 
 </pre>
+</details>
+
+
+
+## 2. What is a path?
+
+<details>
+<summary>Let's explore Unix file structure! </summary>
+<br>
+A path is a literal address!<br />
+Knowing your RELATIVE or ABSOLUTE position in your computer is very important.<br />
+Note: Folders are called "directories", and each directory has its unique identifying address.<br />
+Not a truly new concept since the folder icons on your mac/pc GUI work the same way...<br />
+
+<br><br>
+<img src="https://astrobiomike.github.io/images/file_system_structure.png" width="400" height="400">
+
+Image from @AstrobioMike<br />
+
+Let's check our address using the print working directory (pwd) command
+```{!}
+pwd
 
 
 ## 4. Additional resources and further reading/practice:
