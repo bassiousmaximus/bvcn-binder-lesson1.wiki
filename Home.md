@@ -200,6 +200,22 @@ and have a look at the first 10 lines in the 3.6M file called bin20.fasta.
 ```{!}
 head bin20.fasta
 ```
+last 10 lines of the same file:
+```{!}
+tail bin20.fasta
+```
+
+And finally, lets scroll through the entire file. <br />
+Note that this is a more complex operation that: <br />
+i) requires more memory/time
+ii) may or many not be informative
+iii) requires a "special exit" - lower case "q". 
+
+```{!}
+less bin20.fasta
+```
+to exit type "q" once.<br />
+If necessary, clear your screen.
 
 
 
