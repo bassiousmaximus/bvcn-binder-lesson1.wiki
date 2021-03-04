@@ -94,7 +94,7 @@ Not a truly new concept since the folder icons on your mac/pc GUI work the same 
 
 Image from @AstrobioMike<br />
 
-Let's check our address, using the print working directory (pwd) command, on our terminal sesion using the following command: pwd
+Let's check our address using the print working directory (pwd) command
 ```{!}
 pwd
 ```
