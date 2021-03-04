@@ -175,5 +175,8 @@ head ASVs1_500.fa
 tail ASVs1_500.fa
 ```
 
+Head and tail list the first and last, respectively, 10 lines of the file. 
+Our file prints more lines bc the text is "wrapped"; disregard...
+
 </pre>
 </details>
