@@ -143,7 +143,7 @@ pwd
 
 
 
-## 3. Reading and writing files in the terminal
+## 3. Reading, writing, and moving files and directories in the terminal
 
 <details>
 <summary>Opening existing files and writing new ones </summary>
