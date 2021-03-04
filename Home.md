@@ -22,7 +22,7 @@ Just click the launch/binder icon and enter a fully-functional UNIX working envi
 
 
 <details>
-<summary> "Listing" files and directories </summary>
+<summary> Seeing files and directories </summary>
 <br>
 This command <strong>lists files and folders</strong> at the location where it is executed. 
 <br><br>
@@ -148,6 +148,16 @@ pwd
 <details>
 <summary>Opening existing files and writing new ones </summary>
 <br>
+
+Let's jump directly to the ASVs directory as follows:
+```{!}
+using the absolute path:
+cd home/jovyan/data/ASVs
+#or from your home path:
+~/data/ASVs
+#list the file(s) again:
+ls
+```
 
 
 
