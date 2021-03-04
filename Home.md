@@ -233,7 +233,27 @@ less Hello.txt
 ```
 it should be empty... Exit with "q"!
 
+Next, we will move this empty file one directory up: 
 
+```{!}
+mv Hello.txt ../
+```
+check this directory's content: 
+```{!}
+ls
+```
+Hello.txt is gone... <br />
+
+Let's move up a directory and check for it there!
+
+```{!}
+cd ..
+```
+```{!}
+ls
+```
+
+There it is!
 
 </pre>
 </details>
