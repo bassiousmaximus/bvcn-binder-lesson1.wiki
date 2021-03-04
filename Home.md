@@ -90,8 +90,6 @@ Note: Folders are called "directories", and each directory has its unique identi
 Not a truly new concept since the folder icons on your mac/pc GUI work the same way...<br />
 
 <br><br>
-#![](https://astrobiomike.github.io/images/file_system_structure.png {width=40px height=400px})<br />
-
 <img src="https://astrobiomike.github.io/images/file_system_structure.png" width="400" height="400">
 
 Image from @AstrobioMike<br />
