@@ -281,9 +281,8 @@ ls
 ```
 There it is!
 
-
 </pre>
-</details>
+
 
 ## 4. Additional resources and further reading/practice:
 
@@ -292,5 +291,6 @@ There it is!
 <br>
 Completion of the Unix crash course (~3-5h) prior to next class is highly recommended!
 https://astrobiomike.github.io/unix/
+
 </pre>
 </details>
