@@ -180,7 +180,12 @@ Our file prints more lines bc the text is "wrapped"; disregard...
 
 Next we will checkout the files in the /genomes folder:
 <details>
-<summary> Can you navigate there alone? </summary>
+<summary> Can you navigate there alone? Try then drop down for hints! </summary>
+One way is back one directory, then over to genomes: 
+```{!}
+cd ..
+cd genomes
+```
 <br>
 
 </pre>
