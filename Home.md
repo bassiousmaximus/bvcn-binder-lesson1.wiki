@@ -283,7 +283,6 @@ ls
 ```
 There it is!
 
-<br>
 
 </pre>
 </details>
