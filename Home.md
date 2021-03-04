@@ -122,7 +122,19 @@ Now, let's move to the "ASVs" directory and lists its contents.
 cd ASVs
 ls
 ```
-
-
+A single file (not a folder) is found here. Great... How do we get back "home"? <br />
+Two ways:  <br />
+1) directly return to your home directory <br />
+```{!}
+cd
+pwd
+```
+2) or do a step-wise return <br />
+```{!}
+cd ..
+pwd
+cd ..
+pwd
+```
 </pre>
 </details>
