@@ -94,9 +94,20 @@ Not a truly new concept since the folder icons on your mac/pc GUI work the same 
 
 Image from @AstrobioMike<br />
 
-Let's check our address on our computer using the following command: pwd
+Let's check our address, using the print working directory (pwd) command, on our terminal sesion using the following command: pwd
 ```{!}
 pwd
+```
+The /home/jovyan folder is our home location. That is when we enter this terminal, we are dumped here!<br />
+Now, let's change directories (cd) to see what is in the "data" folder.<br />
+
+```{!}
+cd data
+```
+To list the contents of that folder use the ls command: 
+
+```{!}
+ls 
 ```
 
 </pre>
