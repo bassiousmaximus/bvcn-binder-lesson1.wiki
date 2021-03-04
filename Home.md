@@ -149,13 +149,19 @@ pwd
 <summary>Opening existing files and writing new ones </summary>
 <br>
 
-Let's jump directly to the ASVs directory as follows:
-```{!}
+Let's jump directly to the ASVs directory as follows:<br />
 using the absolute path:
-cd home/jovyan/data/ASVs
-#or from your home path:
-~/data/ASVs
-#list the file(s) again:
+```{!}
+cd /home/jovyan/data/ASVs
+```
+or from your home path:<br />
+```{!}
+cd ~/data/ASVs
+```
+
+and list the file(s) again <br />
+
+```{!}
 ls
 ```
 
