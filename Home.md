@@ -141,11 +141,12 @@ pwd
 
 
 
-## 3. Looking at existing files and writing new ones
-copy and paste (or type) the command below into your terminal screen. press enter.
-```{!, cache=TRUE}
-ls
-```
+## 3. Reading and writing files in the terminal
+
+<details>
+<summary>Opening existing files and writing new ones </summary>
+<br>
+
 
 
 </pre>
